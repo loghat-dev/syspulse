@@ -1,0 +1,14 @@
+# Compiled binary output (root of repo)
+/syspulse
+/syspulse-agent
+/bin/
+/dist/
+
+# SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# Local env / overrides
+.env
+*.local
