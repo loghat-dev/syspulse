@@ -12,3 +12,10 @@
 # Local env / overrides
 .env
 *.local
+
+# local state files
+.agent/
+.antigravity/
+
+# project documents
+docs/
